@@ -141,7 +141,7 @@ export const generateMetadata = async ({
   // The same call as for rendering the page. Should be cached by default react behavior
   const page = await client.getPage(path ?? [], { site, locale });
   const route = page?.layout.sitecore.route;
-
+  
   return {
     ...getPageMetadata(
       route && {
@@ -158,3 +158,4 @@ export const generateMetadata = async ({
     }),
   };
 };
+

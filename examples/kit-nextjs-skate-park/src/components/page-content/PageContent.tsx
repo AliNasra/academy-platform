@@ -40,3 +40,4 @@ export const Default = ({ params, fields, page }: PageContentProps): JSX.Element
     </article>
   );
 };
+
